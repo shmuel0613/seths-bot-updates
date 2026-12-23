@@ -1,7 +1,7 @@
 {
- "version": 1,
+ "version": 2,
  "patch": "SethPatch.zip",
- "sha256": "2be74427317339e7d88beece38005459b2b4692d42626df8e0cb86f3a245a3c1",
- "sig": "118d0b60a150634e4973a326f4db6a6aadc04ade29b94567f83cbbe9fb737945ae57f08e50e4ce6e22f92624675d3b5afd731223185f1cff8a19662f6363d403",
- "notes": "SethBot first release"
+ "sha256": "41edc631dacd2c5b1072934ea94399846edc478e416bcae81383fd5d35cfe9e9",
+ "sig": "89abcaaa8b377c2e08cd758eb5de48006405846ab3b0fbc1b9f59a3bb03305cd107fd15787c420032a8259a3d889c8a001cfc3ab2edcf838f6b3e1ef0f70260b",
+ "notes": "Posts removed; Messages only"
 }
