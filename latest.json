@@ -1,7 +1,7 @@
 {
- "version": 2,
+ "version": 3,
  "patch": "SethPatch.zip",
- "sha256": "41edc631dacd2c5b1072934ea94399846edc478e416bcae81383fd5d35cfe9e9",
- "sig": "89abcaaa8b377c2e08cd758eb5de48006405846ab3b0fbc1b9f59a3bb03305cd107fd15787c420032a8259a3d889c8a001cfc3ab2edcf838f6b3e1ef0f70260b",
- "notes": "Posts removed; Messages only"
+ "sha256": "4bed849481d6a499defd35173f9a9a3b7df5216e1b987819b7d8b7baa01c97bc",
+ "sig": "ba05acc083032358327e5334079a3086b52515d8dead029e1b512c58e336fe88a642870a9b608b3b6d7b169d0e36f2fe830e70317ba6a626e90d03095c3fd300",
+ "notes": "Modern installer, dashboard messages stats, Posts wording removed, phone QR codes"
 }
