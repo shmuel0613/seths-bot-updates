@@ -1,7 +1,7 @@
 {
- "version": 3,
+ "version": 4,
  "patch": "SethPatch.zip",
- "sha256": "4bed849481d6a499defd35173f9a9a3b7df5216e1b987819b7d8b7baa01c97bc",
- "sig": "ba05acc083032358327e5334079a3086b52515d8dead029e1b512c58e336fe88a642870a9b608b3b6d7b169d0e36f2fe830e70317ba6a626e90d03095c3fd300",
- "notes": "Modern installer, dashboard messages stats, Posts wording removed, phone QR codes"
+ "sha256": "4c4cab6047eaf27554954208d38dec6f53a19c2941082cdc163a0a3b5f6f597a",
+ "sig": "3c63123ac6edce6f22a6e342d6bd102a9c4387e18be5cbca62b0e75687d366f77d22470e8b04dc50ecd8ebb440656a9225a2a7586a25ac3593fca4822445cc01",
+ "notes": "Update status moved to Settings > This computer; updates install by themselves"
 }
