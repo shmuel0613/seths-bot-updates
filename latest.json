@@ -1,7 +1,7 @@
 {
- "version": 4,
+ "version": 5,
  "patch": "SethPatch.zip",
- "sha256": "4c4cab6047eaf27554954208d38dec6f53a19c2941082cdc163a0a3b5f6f597a",
- "sig": "3c63123ac6edce6f22a6e342d6bd102a9c4387e18be5cbca62b0e75687d366f77d22470e8b04dc50ecd8ebb440656a9225a2a7586a25ac3593fca4822445cc01",
- "notes": "Update status moved to Settings > This computer; updates install by themselves"
+ "sha256": "4cd1a244ba841946959531c7d513aaea54ad979fd2b4d9d5144728591b830d0e",
+ "sig": "d93d4f1e481012b41c27a3803a6d66083cdaeaa9ab424ee2044f6387b59534e33994d91fbc2cd8ebd1121d29c9ce0aed3fa04e3436abb8ffb7325f793bb2b704",
+ "notes": "Run anyway now really runs; Run now explains when people are waiting; approved people send on the spot; 9:30 display removed."
 }
