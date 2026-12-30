@@ -1,7 +1,7 @@
 {
- "version": 5,
+ "version": 6,
  "patch": "SethPatch.zip",
- "sha256": "4cd1a244ba841946959531c7d513aaea54ad979fd2b4d9d5144728591b830d0e",
- "sig": "d93d4f1e481012b41c27a3803a6d66083cdaeaa9ab424ee2044f6387b59534e33994d91fbc2cd8ebd1121d29c9ce0aed3fa04e3436abb8ffb7325f793bb2b704",
- "notes": "Run anyway now really runs; Run now explains when people are waiting; approved people send on the spot; 9:30 display removed."
+ "sha256": "563e93b686be5a20f64b69d17b01987b04aa2a5ccae7c247308282a1e43ddfe4",
+ "sig": "52126274f7a8a6b4dd76e3311567038fd62e14595ec366df3e8be5ca18077b953012ce03fbc057d76822b7808b89491f156f6de9b30cc058690a0cc6a20e4d0d",
+ "notes": "The list of people waiting for approval shows again."
 }
