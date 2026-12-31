@@ -1,7 +1,7 @@
 {
- "version": 6,
+ "version": 7,
  "patch": "SethPatch.zip",
- "sha256": "563e93b686be5a20f64b69d17b01987b04aa2a5ccae7c247308282a1e43ddfe4",
- "sig": "52126274f7a8a6b4dd76e3311567038fd62e14595ec366df3e8be5ca18077b953012ce03fbc057d76822b7808b89491f156f6de9b30cc058690a0cc6a20e4d0d",
- "notes": "The list of people waiting for approval shows again."
+ "sha256": "b9f8e4d1448807a6b26326d5b69e5baa472c8b6e8e50fe63fee12da38be36005",
+ "sig": "2d9ed29ba1449a86103a7e7f01eab7d7cc49afd7b06c71833a3c2008a749718bffe8383a4337be282a8c5a431ac8a0f45e6043d49f1843753152da2508d8860c",
+ "notes": "Approve & send no longer waits through every client; Working shows live progress."
 }
