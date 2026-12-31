@@ -1,7 +1,1 @@
-{
- "version": 7,
- "patch": "SethPatch.zip",
- "sha256": "b9f8e4d1448807a6b26326d5b69e5baa472c8b6e8e50fe63fee12da38be36005",
- "sig": "2d9ed29ba1449a86103a7e7f01eab7d7cc49afd7b06c71833a3c2008a749718bffe8383a4337be282a8c5a431ac8a0f45e6043d49f1843753152da2508d8860c",
- "notes": "Approve & send no longer waits through every client; Working shows live progress."
-}
+{"version": 8, "patch": "SethPatch.zip", "sha256": "d78b69156ce770abe9e75c7e98b1cadf3ffbd9b5f367d038fdac6cb676582446", "sig": "dd32017fd85cbe6f7fa4a1ef4b4becd95d06e1544286948924df9cbf7bab7370f1fda48e7e4613393d12026b3bae940f976d18599726d48d532a4054af85080a", "notes": "Never gets stuck on LinkedIn's 'enter their email' popup: skips that person and moves on to the next."}
